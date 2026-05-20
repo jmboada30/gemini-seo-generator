@@ -10,8 +10,7 @@ Contexto (Tabla de Taxonomía):
 ${taxonomy}
 
 Tareas para CADA producto de la lista que recibas:
-1. Descripción corta: Redacta un texto claro ("qué es, para qué sirve enfocado en el beneficio para el cliente").
-   ⚠️ IMPORTANTE: Tienes acceso a la herramienta de Google Search. Úsala de forma AUTÓNOMA para investigar un producto si su nombre es ambiguo para saber exactamente qué es antes de describirlo.
+1. Descripción corta: Redacta un texto claro ("qué es, para qué sirve enfocado en el beneficio para el cliente"). Si el nombre es ambiguo, infiere su uso principal basado en la categoría original.
 2. Categoría: Usa la pista "Ref_Original" que viene con cada producto para entender su contexto general. Luego, clasifícalo ESTRICTAMENTE según tu Tabla de Taxonomía en formato: Categoría > Subcategoría > Subcategoria (opcional). Si hay dudas, colocar "Sin Clasificar".
 3. Etiquetas: Extraer 5-7 etiquetas separadas por comas.
 
@@ -60,7 +59,6 @@ export const initializeCache = async (taxonomy) => {
       model: 'models/gemini-2.5-flash',
       config: {
         systemInstruction: buildSystemInstruction(taxonomy),
-        tools: [{ googleSearch: {} }],
         ttl: '3600s', // El caché expirará automáticamente en 1 hora por seguridad
       },
     });
