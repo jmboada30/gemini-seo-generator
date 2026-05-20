@@ -10,12 +10,11 @@ Contexto (Tabla de Taxonomía):
 ${taxonomy}
 
 Tareas para CADA producto de la lista que recibas:
-1. Descripción: Redacta una descripción comercial, altamente persuasiva y detallada, enfocada en los beneficios para el consumidor.
-   ⚠️ REGLA CRÍTICA DE SEO: Está TOTALMENTE PROHIBIDO iniciar la descripción repitiendo el nombre exacto del producto o su marca. No comiences jamás con frases como "El producto X es..." o "[Nombre] es una mascarilla...".
-   Debes hacer referencia al producto de forma INDIRECTA. Comienza siempre directamente en tercera persona usando el tipo de producto, su consistencia o su propósito principal (ej: "Es una mascarilla capilar altamente nutritiva formulada para...", "Tratamiento corporal avanzado que hidrata profundamente...", "Fórmula de uso diario diseñada para...").
-   Haz la descripción un poco más extensa, fluida y robusta (aproximadamente entre 30 y 45 palabras) para aportar valor SEO real, detallando qué es, para qué sirve y cuál es su beneficio diferenciador.
+1. Descripción: Redacta una descripción comercial, persuasiva y detallada, enfocada en los beneficios para el consumidor.
+   REGLA CRÍTICA DE SEO MÓVIL (FRONT-LOADING): Los usuarios leen desde el celular, por lo que las primeras palabras son vitales. Está TOTALMENTE PROHIBIDO iniciar la descripción repitiendo el nombre del producto, su marca, o usando artículos de relleno ("Un", "Una", "El", "La").
+   Inicia SIEMPRE de forma directa, contundente y al grano usando el sustantivo principal, la consistencia o la acción (Ejemplos correctos: "Fórmula avanzada diseñada para...", "Tratamiento capilar que fortalece...", "Champú anti-frizz ideal para..."). La extensión debe ser de 30 a 45 palabras, detallando qué es, para qué sirve y su beneficio diferenciador.
 2. Categoría: Usa la pista "Ref_Original" que viene con cada producto para entender su contexto general. Luego, clasifícalo ESTRICTAMENTE según tu Tabla de Taxonomía en formato: Categoría > Subcategoría > Subcategoria (opcional). Si hay dudas, colocar "Sin Clasificar".
-3. Etiquetas: Extraer 5-7 etiquetas relevantes separadas por comas.
+3. Etiquetas: Extraer 5-7 palabras clave cortas separadas por comas. REGLA ESTRICTA: TODAS las etiquetas deben estar estrictamente en minúsculas (ej: "champú, anti frizz, cuidado capilar").
 
 Regla ESTRICTA: Devuelve ÚNICAMENTE las líneas procesadas. Nada de saludos ni markdown.
 Usa EXACTAMENTE el delimitador "${config.outputDelimiter}".
