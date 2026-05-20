@@ -1,12 +1,176 @@
-TAXONOMIA:
-Salud y Medicamentos:Alivio dolor(Analgésicos,Antipiréticos,Antiinflamatorios,Ansiolíticos,Antimigrañas,Dolor musc/art),Anestesia,Antialérgicos,Antibióticos,Anticlimatico,Antidiabético,Anticoagulantes,Antihemorrágicos,Antimicóticos,Antiparasitarios,Antivirales,Cicatrizantes,Vista,Oídos,Dermatológicos(Antimicótico,Antipruriginoso,Cicatrices/heridas),Hormonales,Cálculos renales,Oncológicos,Psicotrópicos,Reg.micción,Relajante musc,Cardio,Digestiva(Digestivos,Antiácidos,Antiflatulentos,Antiulcerosos,Afecciones buco-faringe,Laxantes,Antidiarreicos,Antieméticos,Antiobesidad,Oligoelementos),Respiratoria/Gripe(Garganta,Antigripales,Descongestionantes,Tos),Sexual,Antiosteoporosis,Antirreumáticos,Vitaminas/Nat(Multivitamínicos,Suplementos),Equipos(Material curación),Higiene(Incontinencia).
+# Taxonomía de Productos
 
-Cuidado Personal:Higiene(Desodorantes,Jabones,Talcos,Baño/Ducha),Higiene Dental(Cepillos,Pastas,Enjuague),Cuidado piel(Loción corp,Cremas,Cuidado facial,Cuidado solar,Afeitadoras,Depilación,Pre-afeitado,Post-afeitado,Aceites,Geles antibact),Cuidado cabello(Champú,Acondicionador,Tratamientos,Tintes,Fijación,Accesorios),Cuidado bucal(Cepillos,Cremas,Enjuagues),Cuidado femenino(Toallas,Protectores,Higiene íntima,Piel/cabello/uñas),Cuidado masculino(Cuerpo,Piel,Cabello,Solar,Afeitado),Cuidado sexual(Preservativos,Lubricantes),Estética(Secador,Plancha),Manos/Pies(Cremas,Mascarillas,Jabones,Cuidado pies).
-
-Belleza:Dermocosméticos(Acné,Rosácea,Pieles grasas,Pieles secas,Pieles sensibles,Limpiadores/Jabón),Cosméticos(Rostro/cuerpo:Maquillaje rostro,Maquillaje cuerpo;Labios:Pintalabios,Gloss,Hidratantes;Ojos:Maquillaje;Uñas,Accesorios),Cuidado facial(Skincare:Limpiadores,Tónicos,Sérums,Cremas,Contorno ojos/labios,Exfoliantes,Mascarillas,Protectores solares,Kits;Skincare coreano:Desmaquillantes,Limpiadores acuosos,Tónicos,Esencias,Sérums,Mascarillas,Contorno ojos/labios,Emulsiones,Cremas,Protectores,Kits),Dispositivos(Herramientas piel,Dispositivos belleza,Accesorios maquillaje,Cuidado corporal,Accesorios cabello,Utensilios uñas,Depilación,Contenedores).
-
-Perfumes:Perfumes,Lociones,Splash,Colonias.
-Médico Quirúrgico:Gasas,Inyectadoras,Yelcos.
-Bebés/Maternidad:Accesorios,Fórmulas,Alimentos,Higiene,Pañales,Vitaminas bebés,Vitaminas embarazadas.
-Misceláneos:Hogar,Mascotas,Papelería.
-Alimentos:Alimentos,Bebidas(Jugos,Gaseosas,Vegetales),Pan(Integral,Blanco,Vitaminas),Dulces/Snacks,Fitness/Dietética,Lácteos(Leche ent,Leche descr,Leche veg,Yogurt,Kefir).
+| CATEGORÍAS | SUBCATEGORÍAS | OTRA | OTRA (Detalle) |
+| :--- | :--- | :--- | :--- |
+| Salud y Medicamentos | Alivio del dolor | Analgésicos | |
+| Salud y Medicamentos | Alivio del dolor | Antipiréticos | |
+| Salud y Medicamentos | Alivio del dolor | Antiinflamatorios | |
+| Salud y Medicamentos | Alivio del dolor | Ansiolíticos | |
+| Salud y Medicamentos | Alivio del dolor | Antimigrañas | |
+| Salud y Medicamentos | Alivio del dolor | Dolor muscular y articular | |
+| Salud y Medicamentos | Alivio del dolor | | |
+| Salud y Medicamentos | Anestesia | | |
+| Salud y Medicamentos | Antialérgicos | | |
+| Salud y Medicamentos | Antibióticos | | |
+| Salud y Medicamentos | Anticlimatico | | |
+| Salud y Medicamentos | Antidiabético | | |
+| Salud y Medicamentos | Anticoagulantes | | |
+| Salud y Medicamentos | Antihemorrágicos | | |
+| Salud y Medicamentos | Antimicóticos | | |
+| Salud y Medicamentos | Antiparasitarios | | |
+| Salud y Medicamentos | Antivirales | | |
+| Salud y Medicamentos | Cicatrizantes | | |
+| Salud y Medicamentos | Cuidado de la vista | | |
+| Salud y Medicamentos | Cuidado de los oídos | | |
+| Salud y Medicamentos | Dermatológicos | | |
+| Salud y Medicamentos | Dermatológicos | Antimicótico | |
+| Salud y Medicamentos | Dermatológicos | Antipruriginoso | |
+| Salud y Medicamentos | Dermatológicos | Cicatrices y heridas | |
+| Salud y Medicamentos | Hormonales | | |
+| Salud y Medicamentos | Medicamentos para cálculos renales | | |
+| Salud y Medicamentos | Oncológicos | | |
+| Salud y Medicamentos | Psicotrópicos | | |
+| Salud y Medicamentos | Regulador de micción | | |
+| Salud y Medicamentos | Relajante muscular | | |
+| Salud y Medicamentos | Salud Cardiovascular | | |
+| Salud y Medicamentos | Salud digestiva | Digestivos | |
+| Salud y Medicamentos | Salud digestiva | Antiácidos | |
+| Salud y Medicamentos | Salud digestiva | Antiflatulentos | |
+| Salud y Medicamentos | Salud digestiva | Antiulcerosos | |
+| Salud y Medicamentos | Salud digestiva | Afecciones buco-faringe | |
+| Salud y Medicamentos | Salud digestiva | Laxantes | |
+| Salud y Medicamentos | Salud digestiva | Antidiarreicos | |
+| Salud y Medicamentos | Salud digestiva | Antieméticos | |
+| Salud y Medicamentos | Salud digestiva | Antiobesidad | |
+| Salud y Medicamentos | Salud digestiva | Oligoelementos | |
+| Salud y Medicamentos | Salud respiratoria y gripe | Dolor de garganta | |
+| Salud y Medicamentos | Salud respiratoria y gripe | Antigripales | |
+| Salud y Medicamentos | Salud respiratoria y gripe | Descongestionantes | |
+| Salud y Medicamentos | Salud respiratoria y gripe | Tratamiento de la tos | |
+| Salud y Medicamentos | Salud sexual | | |
+| Salud y Medicamentos | Antiosteoporosis | | |
+| Salud y Medicamentos | Antirreumáticos | | |
+| Salud y Medicamentos | Vitaminas y productos naturales | Multivitamínicos | |
+| Salud y Medicamentos | Vitaminas y productos naturales | Suplementos | |
+| Salud y Medicamentos | Equipos medicos | | |
+| Salud y Medicamentos | Equipos medicos | Material de curación | |
+| Salud y Medicamentos | Higiene | Incontinencia | |
+| Cuidado Personal | Higiene | Desodorantes | |
+| Cuidado Personal | Higiene | Jabones | |
+| Cuidado Personal | Higiene | Talcos | |
+| Cuidado Personal | Higiene | Baño y Ducha | |
+| Cuidado Personal | Higiene Dental | Cepillos de Dientes | |
+| Cuidado Personal | Higiene Dental | Pastas de Dientes | |
+| Cuidado Personal | Higiene Dental | Enjuague Bucal | |
+| Cuidado Personal | Cuidado de la piel | Loción corporal | |
+| Cuidado Personal | Cuidado de la piel | Cremas | |
+| Cuidado Personal | Cuidado de la piel | Cuidado facial | |
+| Cuidado Personal | Cuidado de la piel | Cuidado solar | |
+| Cuidado Personal | Cuidado de la piel | Afeitadoras | |
+| Cuidado Personal | Cuidado de la piel | Depilación | |
+| Cuidado Personal | Cuidado de la piel | Pre-afeitado | |
+| Cuidado Personal | Cuidado de la piel | Post-afeitado | |
+| Cuidado Personal | Cuidado de la piel | Aceites | |
+| Cuidado Personal | Cuidado de la piel | Geles antibacteriales | |
+| Cuidado Personal | Cuidado del cabello | Champú | |
+| Cuidado Personal | Cuidado del cabello | Acondicionador | |
+| Cuidado Personal | Cuidado del cabello | Tratamientos para el cabello | |
+| Cuidado Personal | Cuidado del cabello | Tintes y coloración | |
+| Cuidado Personal | Cuidado del cabello | Fijación y geles | |
+| Cuidado Personal | Cuidado del cabello | Accesorios para el cabello | |
+| Cuidado Personal | Cuidado bucal | Cepillos dentales | |
+| Cuidado Personal | Cuidado bucal | Cremas dentales | |
+| Cuidado Personal | Cuidado bucal | Enjuagues bucales | |
+| Cuidado Personal | Cuidado femenino | | |
+| Cuidado Personal | Cuidado femenino | Toallas sanitarias | |
+| Cuidado Personal | Cuidado femenino | Protectores diarios | |
+| Cuidado Personal | Cuidado femenino | Higiene íntima | |
+| Cuidado Personal | Cuidado femenino | Piel, cabello y uñas | |
+| Cuidado Personal | Cuidado masculino | Cuidado Corporal | |
+| Cuidado Personal | Cuidado masculino | Cuidado de la Piel | |
+| Cuidado Personal | Cuidado masculino | Cuidado del Cabello | |
+| Cuidado Personal | Cuidado masculino | | |
+| Cuidado Personal | Cuidado masculino | Cuidado Solar | |
+| Cuidado Personal | Cuidado masculino | Afeitado | |
+| Cuidado Personal | Cuidado sexual | Preservativos | |
+| Cuidado Personal | Cuidado sexual | Lubricantes | |
+| Cuidado Personal | Cuidado sexual | | |
+| Cuidado Personal | Estética | Secador de cabello | |
+| Cuidado Personal | Estética | Plancha de cabello | |
+| Cuidado Personal | Cuidado de Manos y Pies | Cremas de Manos | |
+| Cuidado Personal | Cuidado de Manos y Pies | Mascarillas de Manos | |
+| Cuidado Personal | Cuidado de Manos y Pies | Jabones de Manos | |
+| Cuidado Personal | Cuidado de Manos y Pies | Cuidado de Pies | |
+| Belleza | Dermocosméticos | Acné | |
+| Belleza | Dermocosméticos | Rosácea | |
+| Belleza | Dermocosméticos | Pieles grasas | |
+| Belleza | Dermocosméticos | Pieles secas | |
+| Belleza | Dermocosméticos | Pieles sensibles | |
+| Belleza | Dermocosméticos | Limpiadores y Jabon Faciales | |
+| Belleza | Cosméticos | Rostro y cuerpo | Maquillaje para Rostro |
+| Belleza | Cosméticos | Rostro y cuerpo | Maquillaje para cuerpo |
+| Belleza | Cosméticos | Labios | Pintalabios y Tintes Labiales |
+| Belleza | Cosméticos | Labios | Gloss |
+| Belleza | Cosméticos | Labios | Hidratantes |
+| Belleza | Cosméticos | Ojos | Maquillaje de Ojos |
+| Belleza | Cosméticos | Uñas | |
+| Belleza | Cosméticos | Accesorios | |
+| Belleza | Cuidado facial | Skincare | Limpiadores Faciales |
+| Belleza | Cuidado facial | Skincare | Tónicos y Brumas |
+| Belleza | Cuidado facial | Skincare | Sérums y Tratamientos |
+| Belleza | Cuidado facial | Skincare | Cremas Hidratantes y Nutritivas |
+| Belleza | Cuidado facial | Skincare | Contorno de Ojos y Labios |
+| Belleza | Cuidado facial | Skincare | Exfoliantes y Peeling |
+| Belleza | Cuidado facial | Skincare | Mascarillas Faciales |
+| Belleza | Cuidado facial | Skincare | Protectores Solares |
+| Belleza | Cuidado facial | Skincare | Kits y Sets de Regalo |
+| Belleza | Cuidado facial | Skincare coreano | Desmaquillantes en Aceite y Bálsamos |
+| Belleza | Cuidado facial | Skincare coreano | Limpiadores de Base Acuosa (Espumas/Geles) |
+| Belleza | Cuidado facial | Skincare coreano | Tónicos y Brumas |
+| Belleza | Cuidado facial | Skincare coreano | Esencias |
+| Belleza | Cuidado facial | Skincare coreano | Sérums y Tratamientos |
+| Belleza | Cuidado facial | Skincare coreano | Mascarillas Faciales |
+| Belleza | Cuidado facial | Skincare coreano | Contorno de Ojos y Labios |
+| Belleza | Cuidado facial | Skincare coreano | Emulsiones y Lociones |
+| Belleza | Cuidado facial | Skincare coreano | Cremas Hidratantes y Nutritivas |
+| Belleza | Cuidado facial | Skincare coreano | Protectores Solares |
+| Belleza | Cuidado facial | Skincare coreano | Kits de Rutina Coreana |
+| Belleza | Dispositivos y herramientas | Herramientas de Cuidado de la Piel | |
+| Belleza | Dispositivos y herramientas | Dispositivos de belleza | |
+| Belleza | Dispositivos y herramientas | Accesorios de Maquillaje | |
+| Belleza | Dispositivos y herramientas | Cuidado corporal | |
+| Belleza | Dispositivos y herramientas | Accesorios de Cabello | |
+| Belleza | Dispositivos y herramientas | Utensilios para uñas | |
+| Belleza | Dispositivos y herramientas | Productos de Depilación | |
+| Belleza | Dispositivos y herramientas | Contenedores de maquillaje | |
+| Perfumes y Fragancias | Perfumes | | |
+| Perfumes y Fragancias | Lociones | | |
+| Perfumes y Fragancias | Splash | | |
+| Perfumes y Fragancias | Colonias | | |
+| Médico Quirúrgico | Gasas | | |
+| Médico Quirúrgico | Inyectadoras | | |
+| Médico Quirúrgico | Yelcos | | |
+| Bebés y Maternidad | Accesorios para bebes | | |
+| Bebés y Maternidad | Fórmulas y leche infantiles | | |
+| Bebés y Maternidad | Alimentos infantiles | | |
+| Bebés y Maternidad | Higiene para bebés | | |
+| Bebés y Maternidad | Pañales y toallas húmedas | | |
+| Bebés y Maternidad | Vitaminas para bebes | | |
+| Bebés y Maternidad | Vitaminas para embarazadas | | |
+| Misceláneos | Hogar | | |
+| Misceláneos | Mascotas | | |
+| Misceláneos | Papelería | | |
+| Alimentos y Bebidas | Alimentos | | |
+| Alimentos y Bebidas | Bebidas | Jugos | |
+| Alimentos y Bebidas | Bebidas | Gaseosas | |
+| Alimentos y Bebidas | Bebidas | Vegetales | |
+| Alimentos y Bebidas | Pan | Integral | |
+| Alimentos y Bebidas | Pan | Blanco | |
+| Alimentos y Bebidas | Pan | Con vitaminas | |
+| Alimentos y Bebidas | Dulces y snacks | | |
+| Alimentos y Bebidas | Fitness y dietética | | |
+| Alimentos y Bebidas | Lácteos | Leche entera | |
+| Alimentos y Bebidas | Lácteos | Leche descremada | |
+| Alimentos y Bebidas | Lácteos | Leche vegetal | |
+| Alimentos y Bebidas | Lácteos | Yogurt | |
+| Alimentos y Bebidas | Lácteos | Kefir | |

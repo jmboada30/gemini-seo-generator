@@ -1,2 +1,8 @@
 .env
 node_modules
+
+# archivos
+productos_crudos.csv
+productos_duplicados.csv
+productos_procesados.csv
+skus_procesados.txt
