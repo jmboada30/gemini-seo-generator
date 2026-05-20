@@ -1,0 +1,12 @@
+TAXONOMIA:
+Salud y Medicamentos:Alivio dolor(Analgésicos,Antipiréticos,Antiinflamatorios,Ansiolíticos,Antimigrañas,Dolor musc/art),Anestesia,Antialérgicos,Antibióticos,Anticlimatico,Antidiabético,Anticoagulantes,Antihemorrágicos,Antimicóticos,Antiparasitarios,Antivirales,Cicatrizantes,Vista,Oídos,Dermatológicos(Antimicótico,Antipruriginoso,Cicatrices/heridas),Hormonales,Cálculos renales,Oncológicos,Psicotrópicos,Reg.micción,Relajante musc,Cardio,Digestiva(Digestivos,Antiácidos,Antiflatulentos,Antiulcerosos,Afecciones buco-faringe,Laxantes,Antidiarreicos,Antieméticos,Antiobesidad,Oligoelementos),Respiratoria/Gripe(Garganta,Antigripales,Descongestionantes,Tos),Sexual,Antiosteoporosis,Antirreumáticos,Vitaminas/Nat(Multivitamínicos,Suplementos),Equipos(Material curación),Higiene(Incontinencia).
+
+Cuidado Personal:Higiene(Desodorantes,Jabones,Talcos,Baño/Ducha),Higiene Dental(Cepillos,Pastas,Enjuague),Cuidado piel(Loción corp,Cremas,Cuidado facial,Cuidado solar,Afeitadoras,Depilación,Pre-afeitado,Post-afeitado,Aceites,Geles antibact),Cuidado cabello(Champú,Acondicionador,Tratamientos,Tintes,Fijación,Accesorios),Cuidado bucal(Cepillos,Cremas,Enjuagues),Cuidado femenino(Toallas,Protectores,Higiene íntima,Piel/cabello/uñas),Cuidado masculino(Cuerpo,Piel,Cabello,Solar,Afeitado),Cuidado sexual(Preservativos,Lubricantes),Estética(Secador,Plancha),Manos/Pies(Cremas,Mascarillas,Jabones,Cuidado pies).
+
+Belleza:Dermocosméticos(Acné,Rosácea,Pieles grasas,Pieles secas,Pieles sensibles,Limpiadores/Jabón),Cosméticos(Rostro/cuerpo:Maquillaje rostro,Maquillaje cuerpo;Labios:Pintalabios,Gloss,Hidratantes;Ojos:Maquillaje;Uñas,Accesorios),Cuidado facial(Skincare:Limpiadores,Tónicos,Sérums,Cremas,Contorno ojos/labios,Exfoliantes,Mascarillas,Protectores solares,Kits;Skincare coreano:Desmaquillantes,Limpiadores acuosos,Tónicos,Esencias,Sérums,Mascarillas,Contorno ojos/labios,Emulsiones,Cremas,Protectores,Kits),Dispositivos(Herramientas piel,Dispositivos belleza,Accesorios maquillaje,Cuidado corporal,Accesorios cabello,Utensilios uñas,Depilación,Contenedores).
+
+Perfumes:Perfumes,Lociones,Splash,Colonias.
+Médico Quirúrgico:Gasas,Inyectadoras,Yelcos.
+Bebés/Maternidad:Accesorios,Fórmulas,Alimentos,Higiene,Pañales,Vitaminas bebés,Vitaminas embarazadas.
+Misceláneos:Hogar,Mascotas,Papelería.
+Alimentos:Alimentos,Bebidas(Jugos,Gaseosas,Vegetales),Pan(Integral,Blanco,Vitaminas),Dulces/Snacks,Fitness/Dietética,Lácteos(Leche ent,Leche descr,Leche veg,Yogurt,Kefir).

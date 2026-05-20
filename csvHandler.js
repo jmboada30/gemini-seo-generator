@@ -35,7 +35,6 @@ export const writeResults = async (results) => {
       { id: 'descripcion', title: 'Descripción corta' },
       { id: 'categorias', title: 'Categorías y subcategorias' },
       { id: 'etiquetas', title: 'Etiquetas' },
-      { id: 'marca', title: 'Marcas' },
     ],
     append: fs.existsSync(config.outputCsv),
   });
