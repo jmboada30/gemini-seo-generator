@@ -25,7 +25,6 @@ const main = async () => {
   let cacheName = null;
 
   try {
-    // 🚀 PASO 0: Buscar y limpiar duplicados del archivo original en el arranque
     await preprocessDuplicates();
 
     const taxonomy = loadTaxonomy();

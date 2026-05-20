@@ -5,7 +5,6 @@ import config from './config.js';
 
 const DUPLICATES_CSV = 'productos_duplicados.csv';
 
-// 🚀 NUEVA FUNCIÓN: Se ejecuta al arrancar el script para limpiar el archivo crudo
 export const preprocessDuplicates = () => {
   return new Promise((resolve, reject) => {
     if (!fs.existsSync(config.inputCsv)) {
@@ -116,7 +115,6 @@ export const preprocessDuplicates = () => {
   });
 };
 
-// Retorna los productos restantes libres de duplicados que no se hayan procesado antes
 export const readPendingProducts = (processedSkus) => {
   return new Promise((resolve, reject) => {
     const pending = [];

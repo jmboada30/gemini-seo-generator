@@ -2,7 +2,6 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-// Función auxiliar con Early Return para validar variables
 const getEnv = (key, defaultValue) => {
   const value = process.env[key] || defaultValue;
   if (!value)
@@ -10,7 +9,6 @@ const getEnv = (key, defaultValue) => {
   return value;
 };
 
-// Objeto de configuración centralizado
 const config = {
   apiKey: getEnv('GEMINI_API_KEY'),
   inputCsv: getEnv('INPUT_CSV'),

@@ -1,7 +1,6 @@
 import fs from 'fs';
 import config from './config.js';
 
-// Generador de timestamp local (YYYY-MM-DD HH:MM:SS)
 const getFormattedTimestamp = () => {
   const now = new Date();
   const pad = (n) => n.toString().padStart(2, '0');
@@ -15,7 +14,6 @@ export const loadProcessedSkus = () => {
   const skus = data
     .split('\n')
     .map((line) => {
-      // Extraemos solo el SKU antes de la coma (si existe el timestamp)
       const parts = line.split(',');
       return parts[0].trim();
     })
@@ -27,7 +25,6 @@ export const saveProcessedSkus = (skus) => {
   if (!skus.length) return; // Early return
 
   const timestamp = getFormattedTimestamp();
-  // Guardamos con formato: SKU,YYYY-MM-DD HH:MM:SS
   const data = skus.map((sku) => `${sku},${timestamp}`).join('\n') + '\n';
   fs.appendFileSync(config.trackingFile, data, 'utf-8');
 };
