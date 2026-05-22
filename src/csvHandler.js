@@ -3,7 +3,7 @@ import csv from 'csv-parser';
 import { createObjectCsvWriter } from 'csv-writer';
 import config from './config.js';
 
-const DUPLICATES_CSV = 'productos_duplicados.csv';
+const DUPLICATES_CSV = 'outputs/productos_duplicados.csv';
 
 export const preprocessDuplicates = () => {
   return new Promise((resolve, reject) => {
@@ -152,4 +152,43 @@ export const writeResults = async (results) => {
   });
 
   await csvWriter.writeRecords(results);
+};
+
+export const readProcessedProducts = () => {
+  return new Promise((resolve, reject) => {
+    const rows = [];
+    if (!fs.existsSync(config.outputCsv)) {
+      return resolve([]);
+    }
+    fs.createReadStream(config.outputCsv)
+      .pipe(csv({
+        separator: config.outputDelimiter,
+        headers: ['sku', 'nombre', 'descripcion', 'categorias', 'etiquetas']
+      }))
+      .on('data', (row) => {
+        if (row.sku === 'SKU' || row.sku === 'sku') return;
+        rows.push(row);
+      })
+      .on('end', () => resolve(rows))
+      .on('error', reject);
+  });
+};
+
+export const readDuplicateProducts = () => {
+  return new Promise((resolve, reject) => {
+    const rows = [];
+    if (!fs.existsSync(DUPLICATES_CSV)) {
+      return resolve([]);
+    }
+    fs.createReadStream(DUPLICATES_CSV)
+      .pipe(csv({
+        headers: ['sku', 'nombre', 'descripcion', 'categorias', 'etiquetas', 'imagenes']
+      }))
+      .on('data', (row) => {
+        if (row.sku === 'SKU' || row.sku === 'sku') return;
+        rows.push(row);
+      })
+      .on('end', () => resolve(rows))
+      .on('error', reject);
+  });
 };

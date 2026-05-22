@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gemini SEO Generator - Dashboard Premium</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- BARRA LATERAL (SIDEBAR) -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo-icon">✨</div>
+        <div class="brand-text">
+          <h1>Gemini SEO</h1>
+          <span>AI Catalog Expert</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-tab="dashboard" id="btn-dashboard">
+          <span class="btn-icon">📊</span> Panel Principal
+        </button>
+        <button class="nav-btn" data-tab="explorer" id="btn-explorer">
+          <span class="btn-icon">📂</span> Explorador
+        </button>
+        <button class="nav-btn" data-tab="catalog" id="btn-catalog">
+          <span class="btn-icon">🛍️</span> Catálogo
+        </button>
+        <button class="nav-btn" data-tab="taxonomy" id="btn-taxonomy">
+          <span class="btn-icon">🏷️</span> Taxonomía
+        </button>
+        <button class="nav-btn" data-tab="config" id="btn-config">
+          <span class="btn-icon">⚙️</span> Configuración
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="status-indicator">
+          <span class="dot pulse-green" id="connection-dot"></span>
+          <span id="connection-text">Conectado a Local</span>
+        </div>
+        <div class="app-version">v1.0.0</div>
+      </div>
+    </aside>
+
+    <!-- ÁREA DE CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+      <!-- CABECERA -->
+      <header class="content-header">
+        <div class="header-title">
+          <h2 id="current-tab-title">Panel Principal</h2>
+          <p id="current-tab-desc">Administra, procesa y optimiza el catálogo de productos con Inteligencia Artificial.</p>
+        </div>
+        <div class="header-actions">
+          <div class="quick-status-badge" id="ai-status-badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text" id="ai-status-text">IA Lista</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- SECCIÓN: PANEL PRINCIPAL (DASHBOARD) -->
+      <section class="tab-panel active" id="panel-dashboard">
+        <!-- Tarjetas de Estadísticas -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon purple-glow">📦</div>
+            <div class="stat-info">
+              <h3>Total Catálogo</h3>
+              <p class="stat-value" id="stat-total">0</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon yellow-glow">⏳</div>
+            <div class="stat-info">
+              <h3>Pendientes IA</h3>
+              <p class="stat-value" id="stat-pending">0</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon green-glow">✅</div>
+            <div class="stat-info">
+              <h3>Procesados</h3>
+              <p class="stat-value" id="stat-processed">0</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon red-glow">⚠️</div>
+            <div class="stat-info">
+              <h3>Duplicados</h3>
+              <p class="stat-value" id="stat-duplicates">0</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Controles de Procesamiento -->
+        <div class="dashboard-controls-card">
+          <div class="card-header">
+            <h3>Controlador de Lotes</h3>
+            <p>Envía productos únicos a los servidores de Gemini en lotes optimizados y con manejo inteligente de límites de tasa.</p>
+          </div>
+          <div class="control-actions">
+            <button class="btn btn-primary" id="btn-start-process">
+              <span class="icon">🚀</span> Iniciar Generación SEO
+            </button>
+            <button class="btn btn-danger" id="btn-stop-process" disabled>
+              <span class="icon">🛑</span> Detener Proceso
+            </button>
+          </div>
+          
+          <!-- Barra de Progreso Avanzada -->
+          <div class="progress-container" id="process-progress-box" style="display: none;">
+            <div class="progress-details">
+              <span class="progress-status" id="progress-status-text">Procesando...</span>
+              <span class="progress-percentage" id="progress-percentage-text">0%</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill" id="progress-bar-fill" style="width: 0%;"></div>
+            </div>
+            <div class="progress-counts" id="progress-counts-text">
+              Lote 0 de 0 | 0 productos procesados
+            </div>
+          </div>
+        </div>
+
+        <!-- Consola / Terminal de Eventos en Vivo -->
+        <div class="terminal-card">
+          <div class="terminal-header">
+            <div class="terminal-buttons">
+              <span class="term-btn close"></span>
+              <span class="term-btn minimize"></span>
+              <span class="term-btn zoom"></span>
+            </div>
+            <div class="terminal-title">Consola de Eventos en Tiempo Real</div>
+            <button class="btn-clear-terminal" id="btn-clear-terminal" title="Limpiar Consola">🧹 Limpiar</button>
+          </div>
+          <div class="terminal-body" id="terminal-console">
+            <div class="terminal-line system">[SISTEMA] Servidor de logs conectado. Listo para recibir eventos...</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: EXPLORADOR DE ARCHIVOS -->
+      <section class="tab-panel" id="panel-explorer">
+        <div class="explorer-grid">
+          <!-- Entrada (inputs) -->
+          <div class="explorer-column">
+            <div class="column-header">
+              <h3>📂 Directorio de Entrada (inputs/)</h3>
+              <p>Archivos utilizados como bases de datos y taxonomías.</p>
+            </div>
+            <div class="file-list" id="explorer-inputs-list">
+              <div class="loading-spinner-box"><div class="spinner"></div></div>
+            </div>
+          </div>
+
+          <!-- Salida (outputs) -->
+          <div class="explorer-column">
+            <div class="column-header">
+              <h3>💾 Directorio de Salida (outputs/)</h3>
+              <p>Resultados generados, registros históricos y auditoría.</p>
+            </div>
+            <div class="file-list" id="explorer-outputs-list">
+              <div class="loading-spinner-box"><div class="spinner"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: CATÁLOGO DE PRODUCTOS -->
+      <section class="tab-panel" id="panel-catalog">
+        <div class="catalog-manager">
+          <!-- Sub-pestañas del Catálogo -->
+          <div class="catalog-tabs">
+            <button class="catalog-tab-btn active" data-subtab="pending" id="subtab-pending">Pendientes de IA</button>
+            <button class="catalog-tab-btn" data-subtab="processed" id="subtab-processed">Procesados con Éxito</button>
+            <button class="catalog-tab-btn" data-subtab="duplicates" id="subtab-duplicates">Flagged Duplicados</button>
+          </div>
+
+          <!-- Barra de Filtros y Búsqueda -->
+          <div class="catalog-filters">
+            <div class="search-input-wrapper">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="catalog-search" placeholder="Buscar por SKU, Nombre, Descripción o Categoría...">
+            </div>
+            <div class="filter-stats" id="catalog-counter">
+              Mostrando 0 productos
+            </div>
+          </div>
+
+          <!-- Contenedor de la Tabla -->
+          <div class="table-container">
+            <table id="catalog-table">
+              <thead>
+                <!-- Se inyecta dinámicamente -->
+              </thead>
+              <tbody id="catalog-tbody">
+                <tr>
+                  <td colspan="6" class="td-empty">Selecciona una categoría para ver los productos</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: TAXONOMÍA -->
+      <section class="tab-panel" id="panel-taxonomy">
+        <div class="taxonomy-editor-card">
+          <div class="card-header-flex">
+            <div>
+              <h3>Estructura de Taxonomía Farmacéutica</h3>
+              <p>Define la jerarquía de categorización oficial para alimentar el contexto de Gemini. Edita en texto plano.</p>
+            </div>
+            <button class="btn btn-primary" id="btn-save-taxonomy">
+              <span class="icon">💾</span> Guardar Taxonomía
+            </button>
+          </div>
+          <div class="editor-wrapper">
+            <div class="line-numbers" id="taxonomy-line-numbers"></div>
+            <textarea id="taxonomy-textarea" spellcheck="false" placeholder="Cargando taxonomía..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: CONFIGURACIÓN -->
+      <section class="tab-panel" id="panel-config">
+        <div class="config-grid">
+          <form id="config-form" onsubmit="return false;">
+            <!-- Credenciales IA -->
+            <div class="config-section">
+              <div class="section-title">
+                <h4>🔑 Credenciales de Inteligencia Artificial</h4>
+                <p>Configura la clave de acceso a las APIs de Google Gemini.</p>
+              </div>
+              <div class="form-group">
+                <label for="config-apikey">Gemini API Key</label>
+                <div class="input-password-wrapper">
+                  <input type="password" id="config-apikey" placeholder="Ingresa tu clave de API de Google Gen AI">
+                  <button type="button" class="btn-toggle-password" id="btn-toggle-apikey">👁️</button>
+                </div>
+                <small class="form-help">Obligatoria para modelos `gemini-2.5-flash` y sistemas de Caché Contextual.</small>
+              </div>
+            </div>
+
+            <!-- Rutas e Archivos -->
+            <div class="config-section">
+              <div class="section-title">
+                <h4>📁 Rutas de Archivos en Workspace</h4>
+                <p>Especifica los archivos CSV y de persistencia local.</p>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="config-inputcsv">CSV de Entrada (Productos Crudos)</label>
+                  <input type="text" id="config-inputcsv">
+                </div>
+                <div class="form-group">
+                  <label for="config-outputcsv">CSV de Salida (Productos Optimizados)</label>
+                  <input type="text" id="config-outputcsv">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="config-taxonomyfile">Archivo de Taxonomía (.txt)</label>
+                  <input type="text" id="config-taxonomyfile">
+                </div>
+                <div class="form-group">
+                  <label for="config-trackingfile">Historial de SKUs (.txt)</label>
+                  <input type="text" id="config-trackingfile">
+                </div>
+              </div>
+            </div>
+
+            <!-- Parámetros Lotes -->
+            <div class="config-section">
+              <div class="section-title">
+                <h4>⚡ Configuración de Lotes y Tiempos de Espera</h4>
+                <p>Optimiza la velocidad y evita el error de Rate Limit en servidores de Google.</p>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="config-batchsize">Tamaño de Lote (Batch Size)</label>
+                  <input type="number" id="config-batchsize" min="1" max="50">
+                  <small class="form-help">Cantidad de productos enviados en paralelo en un solo prompt.</small>
+                </div>
+                <div class="form-group">
+                  <label for="config-waitms">Espera entre Lotes (ms)</label>
+                  <input type="number" id="config-waitms" min="5000" step="500">
+                  <small class="form-help">Segundos de espera para el Rate Limit. Mínimo recomendado: 5000ms.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="config-footer">
+              <button type="button" class="btn btn-primary" id="btn-save-config">
+                <span class="icon">✔️</span> Guardar Cambios
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Notificaciones Toast -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Motor Javascript de la Aplicación -->
+  <script src="app.js"></script>
+</body>
+</html>
